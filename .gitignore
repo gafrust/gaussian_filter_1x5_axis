@@ -1,0 +1,44 @@
+# Vivado project files
+*.jou
+*.log
+*.str
+*.xpr
+*.xml
+*.html
+*.txt
+
+# Directories to ignore
+*.data/
+*.runs/
+*.cache/
+*.hw/
+*.sim/
+*.ip_user_files/
+*.sdk/
+*.hwh
+*.bit
+*.ltx
+
+# Build artifacts
+*.dcp
+*.pbi
+*.rpt
+*.mdd
+
+# Simulation
+*.wdb
+*.vcd
+*.vpd
+*.wcfg
+
+# Temporary files
+*~
+*.tmp
+*.bak
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Vivado project directories
+gaussian_filter_1x5_axis/
