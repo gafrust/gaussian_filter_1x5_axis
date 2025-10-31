@@ -9,6 +9,8 @@ Video processing Gaussian filter with 1x5 kernel for FPGA implementation.
 - `scripts/` - Build and simulation scripts
 - `src/constraints/` - Timing constraints
 - `env/` - Environment setup
+- `python` - python scripts and raw files
+
 
 ## Branch Strategy
 
@@ -17,3 +19,4 @@ Video processing Gaussian filter with 1x5 kernel for FPGA implementation.
 - `ip-core` - IP core implementation
 - `bd-design` - Block Design
 - `scripts` - build automation
+- `python` - python scripts and raw files
